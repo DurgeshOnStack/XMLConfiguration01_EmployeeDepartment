@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+   <bean id="dep" class="com.nit.sbeans.Department">
+   <constructor-arg value="201"></constructor-arg>
+   <constructor-arg value="IT"></constructor-arg>
+   </bean>
+   
+   <bean id="emp" class="com.nit.sbeans.Employee">
+   <constructor-arg value="12"></constructor-arg>
+   <constructor-arg value="Satish"></constructor-arg>
+   <constructor-arg ref="dep"></constructor-arg>
+   </bean>
+</beans>
